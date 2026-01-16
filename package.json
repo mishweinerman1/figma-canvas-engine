@@ -1,0 +1,22 @@
+{
+  "name": "canvas-engine",
+  "version": "1.0.0",
+  "description": "Figma-like canvas engine for graphic design",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "canvas",
+    "graphics",
+    "editor",
+    "figma"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
+
